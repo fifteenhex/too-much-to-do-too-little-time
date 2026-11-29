@@ -37,7 +37,10 @@
 - GCC16 syscall register f'ing upping
   - v1 - https://lore.kernel.org/linux-m68k/8d2febd9-3912-410d-898c-16500d2692a1@app.fastmail.com/T/#m4bc83c8fffbf5a4020541c1678bad1c4c53e9aec
   - v2 - https://lore.kernel.org/linux-m68k/20261125014737.2421722-1-daniel@0x0f.com/T/#u
-
+ 
+- GCC16 060 fpu fup
+  - https://github.com/fifteenhex/buildroot/tree/intern-m68k-toolchain-20261128
+  
 ## Amiga
 - Clean up, resend mediator
   - RFC https://lore.kernel.org/all/20251007092313.755856-1-daniel@thingy.jp/
