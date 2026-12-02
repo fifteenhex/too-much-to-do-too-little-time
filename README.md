@@ -219,3 +219,7 @@ e17:/#
 
 - Basic version (done)
 - Use to auto-clank the MC68VZ328 board
+
+# Outsource my brain to GPUs
+
+https://github.com/fifteenhex/skillz-that-don-t-pay-the-bills
