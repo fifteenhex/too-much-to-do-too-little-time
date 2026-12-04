@@ -40,6 +40,9 @@
  
 - GCC16 060 fpu fup
   - https://github.com/fifteenhex/buildroot/tree/intern-m68k-toolchain-20261128
+ 
+- Borked DMA
+  - https://lore.kernel.org/linux-m68k/20261203235521.2914377-1-daniel@0x0f.com/T/#u
   
 ## Amiga
 - Clean up, resend mediator
