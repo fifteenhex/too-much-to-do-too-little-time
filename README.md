@@ -60,6 +60,8 @@
 - Fix the keyboard mapping
 
 - AmigaOS userspace emulation :DDDDD
+  - binfmt for Amiga hunk binaries - https://github.com/fifteenhex/amigafmt
+  - workbench workalike - https://github.com/fifteenhex/wbde.git
 
 ### amibootng (https://github.com/fifteenhex/amibootng)
 
