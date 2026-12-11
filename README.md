@@ -65,6 +65,8 @@
 - AmigaOS userspace emulation :DDDDD
   - binfmt for Amiga hunk binaries - https://github.com/fifteenhex/amigafmt
   - workbench workalike - https://github.com/fifteenhex/wbde.git
+ 
+- Get another serial cable that works with the Amiga, fix the second A4000
 
 ### amibootng (https://github.com/fifteenhex/amibootng)
 
