@@ -142,15 +142,17 @@ e17:/#
   - v1 https://lore.kernel.org/lkml/20260626171906.476688-1-daniel@thingy.jp/
 
 # nolibc
-- send dirfd()
+- send dirfd() (done)
   - v1 https://lore.kernel.org/lkml/20260828112204.104111-1-daniel@thingy.jp/
   - v2 https://lore.kernel.org/lkml/20261007052914.888956-1-daniel@thingy.jp/
   - v3 https://lore.kernel.org/lkml/20261031043000.145709-1-daniel@thingy.jp/
 - send sendfile() series (done)
   - v1 https://lore.kernel.org/lkml/20260828103205.384589-1-daniel@thingy.jp/
 - rework, send static pie series.
-- rework, send fallocate()
+- rework, send fallocate() (done)
   - v4 https://lore.kernel.org/lkml/20260507090353.356764-1-daniel@thingy.jp/
+  - v5
+  - v6
 - rework, send statfs()
   - v4 (part of fallocate series) https://lore.kernel.org/lkml/20260507090353.356764-3-daniel@thingy.jp/
 - rework, send sh _start_c far call fix (try the .text.sorted linker section approach)
