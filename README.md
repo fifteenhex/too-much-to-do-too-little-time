@@ -31,10 +31,10 @@
 
 ## General
 
-- 060 PCR cpu info
+- 060 PCR cpu info (done)
   - v1 - https://lore.kernel.org/linux-m68k/20261119123558.2108296-1-daniel@0x0f.com/T/#t
  
-- GCC16 syscall register f'ing upping
+- GCC16 syscall register f'ing upping (done)
   - v1 - https://lore.kernel.org/linux-m68k/8d2febd9-3912-410d-898c-16500d2692a1@app.fastmail.com/T/#m4bc83c8fffbf5a4020541c1678bad1c4c53e9aec
   - v2 - https://lore.kernel.org/linux-m68k/20261125014737.2421722-1-daniel@0x0f.com/T/#u
  
@@ -226,6 +226,10 @@ e17:/#
 
 - Basic version (done)
 - Use to auto-clank the MC68VZ328 board
+
+## Automated configuration of the test environment
+
+- A tool for the serial console host boxes to pull their configuration via MQTT,
 
 # Outsource my brain to GPUs
 
