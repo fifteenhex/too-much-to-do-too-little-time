@@ -218,12 +218,16 @@ claude loves these as it can throw together crap into an initramfs and boot it o
 ## [smolutils](https://github.com/fifteenhex/smolutils.git)
   - Add memfd + futex IPC primitive
   - Change calls to resolv to pass an open memfd instead of on the command line?
-## [smoldrm](https://github.com/fifteenhex/smoldrm.git)
+
 ## [smolbus](https://github.com/fifteenhex/smolbus.git)
 ## [smolmqtt](https://github.com/fifteenhex/smolmqtt.git)
 ## [smolwebui](https://github.com/fifteenhex/smolwebui.git)
 ## [smolstub](https://github.com/fifteenhex/smolstub.git)
 ## [smoltls](https://github.com/fifteenhex/smoltls.git)
+
+## [smoldrm](https://github.com/fifteenhex/smoldrm.git)
+### [smol2d](https://github.com/fifteenhex/smol2d.git)
+### [smolgpu](https://github.com/fifteenhex/smolgpu.git)
 
 # PowerPC
 
