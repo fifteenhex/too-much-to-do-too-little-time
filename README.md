@@ -2,6 +2,7 @@
 
 ## Landisk
 
+- CF/HD disk imagebuilder - https://github.com/fifteenhex/landiskfuntime
 - Get u-boot working
   - Works, both LANDISK versions
 - Fix all the existing kernel bugs
