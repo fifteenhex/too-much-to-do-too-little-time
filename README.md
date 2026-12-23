@@ -226,7 +226,7 @@ e17:/#
 
 ## Make old board clanking more automated:
 
-### Crumpet debug tool (https://github.com/fifteenhex/crumpet)
+### [Crumpet debug tool](https://github.com/fifteenhex/crumpet)
 
 - Basic version (done)
 - Use to auto-clank the MC68VZ328 board
