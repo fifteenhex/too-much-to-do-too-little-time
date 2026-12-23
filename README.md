@@ -176,6 +176,10 @@ e17:/#
 
 - Fix Sun LX.
   - Needs PSU replacement
+ 
+## Recreate old computers in FPGA
+
+
 
 # lab equipment
 
