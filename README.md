@@ -14,7 +14,8 @@
 - Get u-boot working (sorta done)
 - Get linux booting (done)
 
-## Recreate SuperH5 (https://github.com/fifteenhex/superh5re)
+## Recreate SuperH5 (Boots SH5 linux + SH4 debian)
+- https://github.com/fifteenhex/superh5re
 
 # Mstar stuff
 
