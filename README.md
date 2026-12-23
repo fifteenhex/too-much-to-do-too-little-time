@@ -179,7 +179,9 @@ e17:/#
  
 ## Recreate old computers in FPGA
 
+### Chip recreations
 
+- [retrochips](https://github.com/fifteenhex/retrochips)
 
 # lab equipment
 
@@ -209,6 +211,9 @@ e17:/#
   - https://github.com/fifteenhex/xradio/pull/30
 
 # smol-verse
+
+smol<something> are nolibc based tools that are meant to allow me (or maybe even you!) to build things on top of linux quickly, without using a lot of memory etc.
+claude loves these as it can throw together crap into an initramfs and boot it on a target.
 
 ## [smolutils](https://github.com/fifteenhex/smolutils.git)
   - Add memfd + futex IPC primitive
