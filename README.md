@@ -211,6 +211,7 @@ e17:/#
   - Change calls to resolv to pass an open memfd instead of on the command line?
 ## [smoldrm](https://github.com/fifteenhex/smoldrm.git)
 ## [smolbus](https://github.com/fifteenhex/smolbus.git)
+## [smolmqtt](https://github.com/fifteenhex/smolmqtt.git)
 ## [smolwebui](https://github.com/fifteenhex/smolwebui.git)
 ## [smolstub](https://github.com/fifteenhex/smolstub.git)
 ## [smoltls](https://github.com/fifteenhex/smoltls.git)
