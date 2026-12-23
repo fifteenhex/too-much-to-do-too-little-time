@@ -224,7 +224,8 @@ claude loves these as it can throw together crap into an initramfs and boot it o
 ## [smolwebui](https://github.com/fifteenhex/smolwebui.git)
 ## [smolstub](https://github.com/fifteenhex/smolstub.git)
 ## [smoltls](https://github.com/fifteenhex/smoltls.git)
-
+## [smolinput](https://github.com/fifteenhex/smolinput.git)
+## [smolalsa](https://github.com/fifteenhex/smolalsa.git)
 ## [smoldrm](https://github.com/fifteenhex/smoldrm.git)
 ### [smol2d](https://github.com/fifteenhex/smol2d.git)
 ### [smolgpu](https://github.com/fifteenhex/smolgpu.git)
