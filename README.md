@@ -87,7 +87,7 @@
   - Started, https://github.com/fifteenhex/macgfxre
 
 ## MVME147
-- Write new u-boot SPL with autoboot to EPROMs
+- Write new u-boot SPL with autoboot to EPROMs (done 2027/01/01)
 
 ## MVME other
 
