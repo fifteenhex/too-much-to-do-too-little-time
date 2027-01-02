@@ -76,6 +76,8 @@
  
 - Get another serial cable that works with the Amiga, fix the second A4000
 
+- Use JTAG on the 060 to debug the Cyberstorm and the other 060 card
+
 ### amibootng (https://github.com/fifteenhex/amibootng)
 
 - Finish up "amibootng" so Amiga linux testing is less painful (done)
