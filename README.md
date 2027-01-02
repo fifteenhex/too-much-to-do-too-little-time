@@ -67,6 +67,9 @@
 - Fix mutliple floppy drives
   - https://lore.kernel.org/lkml/20261227130844.908512-1-daniel@0x0f.com/
 
+- AFFS splice fix
+ - https://lore.kernel.org/lkml/20270102021529.1437843-1-daniel@0x0f.com/
+
 - AmigaOS userspace emulation :DDDDD
   - binfmt for Amiga hunk binaries - https://github.com/fifteenhex/amigafmt
   - workbench workalike - https://github.com/fifteenhex/wbde.git
