@@ -64,7 +64,7 @@
  
 - Fix the keyboard mapping
 
-- Fix mutliple floppy drives
+- Fix mutliple floppy drives (done)
   - https://lore.kernel.org/lkml/20261227130844.908512-1-daniel@0x0f.com/
 
 - AFFS splice fix
