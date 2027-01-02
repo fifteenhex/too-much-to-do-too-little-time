@@ -166,9 +166,10 @@ e17:/#
 - rework, send sh _start_c far call fix (try the .text.sorted linker section approach)
   - v1 https://lore.kernel.org/lkml/20261022100159.525910-1-daniel@0x0f.com/
 
-# romjak (https://github.com/fifteenhex/romjak)
+# [romjak](https://github.com/fifteenhex/romjak)
 
-- Fix it so it can split the roms for MVME147
+- Fix it so it can split the roms for MVME147 (done)
+  - Create working split/mirrored roms.
 
 # tdfx
 
